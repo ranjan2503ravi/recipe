@@ -3,7 +3,6 @@ import Footer from "./components/footer/Footer";
 import Header from "./components/header/Header";
 import Context from "./context/Context";
 import "./globals.css";
-import { ClerkProvider } from "@clerk/nextjs";
 
 export const metadata = {
   title: "Create Next App",
@@ -13,16 +12,14 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <Context>
-     <ClerkProvider>
-    <html lang="en">
-      <body className="bg-[#ebe9e9]">
+      <html lang="en">
+        <body className="bg-[#ebe9e9]">
           <Header />
-          <Cuisine/>
-            {children}
-            <Footer/>
-      </body>
+          <Cuisine />
+          {children}
+          <Footer />
+        </body>
       </html>
-      </ClerkProvider>
-      </Context>
+    </Context>
   );
 }

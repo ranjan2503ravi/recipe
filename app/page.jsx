@@ -13,7 +13,7 @@ const Page = () => {
     <section className="bg-gray-50 py-8 px-4">
       <div className="max-w-7xl mx-auto">
 
-        {/* Dynamic Heading */}
+        
         <div className="text-center mb-6">
           <h1 className="text-2xl md:text-3xl font-bold tracking-tight">
 
@@ -34,7 +34,7 @@ const Page = () => {
           </p>
         </div>
 
-        {/* Loading State */}
+     
         {loading ? (
           <Loading />
         ) : Data && Data.length === 0 ? (
@@ -44,7 +44,7 @@ const Page = () => {
             </p>
           </div>
         ) : (
-          /* Recipes Grid */
+          
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
             {Data &&
               Data.map((meal) => (
@@ -53,7 +53,7 @@ const Page = () => {
                   className="group bg-white rounded-xl shadow-sm hover:shadow-md 
                              transition-all duration-300 overflow-hidden cursor-pointer"
                 >
-                  {/* Image */}
+                  
                   <div className="overflow-hidden">
                     <img
                       src={meal.strMealThumb}
@@ -63,7 +63,7 @@ const Page = () => {
                     />
                   </div>
 
-                  {/* Title */}
+                  
                   <div className="p-3 text-center">
                     <h2 className="text-sm font-medium text-gray-800 truncate">
                       {meal.strMeal}

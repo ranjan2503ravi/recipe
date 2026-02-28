@@ -25,7 +25,7 @@ const Context = ({ children }) => {
     }
   };
 
-  // Default load
+  
   useEffect(() => {
     fetchData("search.php?f=a", null);
   }, []);
